@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none">
+  <rect width="640" height="340" rx="14" fill="#080B18" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <rect x="42" y="115" width="146" height="110" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <text x="115" y="162" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#E6EDF3">Markdown</text>
+  <text x="115" y="190" text-anchor="middle" font-family="monospace" font-size="13" fill="#B3BFCA">sources/*.md</text>
+  <path d="M198 170 H236" stroke="#38F9D7" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="234,164 246,170 234,176" fill="#38F9D7"/>
+  <rect x="248" y="98" width="148" height="144" rx="10" fill="rgba(56,249,215,0.06)" stroke="#38F9D7" stroke-width="1.5"/>
+  <text x="322" y="152" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#38F9D7">md2ppt Core</text>
+  <text x="322" y="182" text-anchor="middle" font-family="monospace" font-size="13" fill="#E6EDF3">AST + Layouts</text>
+  <text x="322" y="206" text-anchor="middle" font-family="monospace" font-size="13" fill="#B3BFCA">Theme + Shiki</text>
+  <path d="M406 170 H444" stroke="#38F9D7" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="442,164 454,170 442,176" fill="#38F9D7"/>
+  <rect x="456" y="115" width="142" height="110" rx="10" fill="rgba(83,193,238,0.07)" stroke="#53C1EE" stroke-width="1.5"/>
+  <text x="527" y="162" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#E6EDF3">HTML PPT</text>
+  <text x="527" y="190" text-anchor="middle" font-family="monospace" font-size="13" fill="#53C1EE">Offline Single</text>
+</svg>

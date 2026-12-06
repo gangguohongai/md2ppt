@@ -1,0 +1,14 @@
+{
+  "name": "@md2ppt/runtime",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.global.js",
+  "exports": {
+    ".": "./dist/index.global.js",
+    "./runtime.css": "./src/runtime.css"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format iife --global-name Md2PptRuntime --minify --clean",
+    "typecheck": "tsc --noEmit"
+  }
+}

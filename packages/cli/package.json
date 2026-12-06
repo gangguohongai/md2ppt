@@ -1,0 +1,23 @@
+{
+  "name": "md2ppt",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "md2ppt": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@md2ppt/core": "0.1.0",
+    "@md2ppt/runtime": "0.1.0",
+    "@md2ppt/themes": "0.1.0",
+    "mermaid": "^12.4.1"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
